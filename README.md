@@ -9,6 +9,9 @@
 - 🟢 **Fail-safe runs.** Deleted, private and caption-less videos come back as **free status rows** with a `note`. The run still **SUCCEEDS**, so schedules and integrations stay green.
 - 💸 **Pay per transcript:** $4 per 1,000 TikTok-caption transcripts. Rows without a transcript are free.
 
+## Related LatentLark Actors
+Looking at which creators promote a brand? [Creator Commerce Competitor Finder (ShopMy & LTK)](https://apify.com/latentlark/creator-commerce-competitor-finder) finds the creators and influencers who link a brand's products on ShopMy and LTK (LIKEtoKNOW.it), with affiliate product links, clicks and public social links.
+
 ## Quick start (about 20 seconds)
 1. Click **Try for free** (or **Start** in Console). The form is prefilled with:
    - two videos: an English career-advice clip and a Portuguese news clip;
